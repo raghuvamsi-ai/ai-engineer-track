@@ -1,0 +1,5 @@
+Artificial intelligence is changing how companies work. Many companies now use
+AI tools to answer customer questions, summarize documents, and write code.
+An AI engineer builds these tools. The engineer connects a language model to
+company data, tests the answers, and makes sure the tools are safe and reliable.
+Data is the heart of every AI system, and good data makes good AI.
